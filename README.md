@@ -55,9 +55,19 @@ bin/rails db:prepare   # создать/мигрировать/засеять п
 
 ## Тесты
 
+Тесты на RSpec (`rspec-rails`), фабрики — `factory_bot_rails`.
+
 ```bash
-bin/rails test
-bin/rails test:system
+bundle exec rspec              # все тесты
+bundle exec rspec spec/models  # конкретная директория
+bundle exec rspec spec/models/book_spec.rb:12  # конкретный пример
+bundle exec rspec spec/system  # системные тесты (Capybara)
+```
+
+Генераторы Rails сразу создают спеки и фабрики:
+
+```bash
+bin/rails g model Book title:string   # spec/models/book_spec.rb + spec/factories/books.rb
 ```
 
 ## Деплой

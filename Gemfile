@@ -58,4 +58,13 @@ group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
   gem "selenium-webdriver"
+
+  # RSpec testing framework [https://rspec.info]
+  gem "rspec-rails"
+  # Fixture replacement for tests [https://github.com/thoughtbot/factory_bot_rails]
+  gem "factory_bot_rails"
+  # One-liner matchers for common Rails functionality [https://github.com/thoughtbot/shoulda-matchers]
+  gem "shoulda-matchers"
+  # Fake data generation [https://github.com/faker-ruby/faker]
+  gem "faker"
 end

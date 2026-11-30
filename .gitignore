@@ -30,6 +30,9 @@
 
 /public/assets
 
+# Ignore RSpec example status persistence file.
+/spec/examples.txt
+
 # Ignore key files for decrypting credentials and more.
 /config/*.key
 
